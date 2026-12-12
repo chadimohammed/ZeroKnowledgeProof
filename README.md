@@ -1,4 +1,3 @@
-<!-- fallback_ZeroKnowledgeProof_20261212230528_77879 -->
 
 # ZeroKnowledgeProof
 
